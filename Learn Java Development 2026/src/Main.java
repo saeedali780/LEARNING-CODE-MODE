@@ -1,26 +1,33 @@
 import java.util.Scanner;
-public class Main {
-    public static void  main(String[] args){
 
-        // Calculate Area
+// MAD LIBS GAME
+class Main{
+    public static  void main(){
 
-        double width = 0;
-        double height = 0;
-        double area = 0;
+        Scanner scanner =  new Scanner(System.in);
 
-        Scanner scanner = new Scanner(System.in);
+        String adjective1;
+        String noun1;
+        String adjective2;
+        String verb1;
+        String adjective3;
 
-        System.out.print("Enter Width: ");
+        System.out.println("Enter an Adjective (description): ");
+        adjective1 = scanner.nextLine();
+        System.out.println("Enter a noun (animal or person) : ");
+        noun1 = scanner.nextLine();
+        System.out.println("Enter an Adjective (description): ");
+        adjective2 = scanner.nextLine();
+        System.out.println("Enter a verb ending with -ing (action)");
+        verb1 = scanner.nextLine();
+        System.out.println("Enter an Adjective (description): ");
+        adjective3 = scanner.nextLine();
 
-        width = scanner.nextDouble();
+        System.out.println("\n Today I went to a " + adjective1 + " zoo.");
+        System.out.println("In an exhibit, I Saw a " + noun1 + ".");
+        System.out.println(noun1 + " was"  + adjective2 + " and " + verb1 + "!" );
+        System.out.println("I was " + adjective3 + "!");
 
-        System.out.print("Enter Height: ");
-
-        height = scanner.nextDouble();
-
-        area = width * height;
-
-        System.out.println("The Area is: " + area + "cm²");
-
+        scanner.close();
     }
 }
