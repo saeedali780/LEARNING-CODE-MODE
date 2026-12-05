@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// MAD LIBS GAME
+
 class Main{
     public static  void main(){
 
